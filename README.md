@@ -11,7 +11,7 @@
 
 # Hey there, I'm Lakshmi Narayana 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Python+Developer;Django+Developer;SQL+Enthusiast;Aspiring+Software+Engineer;Always+Learning+New+Things!" alt="Typing SVG"/>
+<img src="https://github.com/lakshminarayana260font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Python+Developer;Django+Developer;SQL+Enthusiast;Aspiring+Software+Engineer;Always+Learning+New+Things!" alt="Typing SVG"/>
 
 <br/>
 
@@ -208,7 +208,7 @@ Let's connect, collaborate, and create something amazing together!
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<a href="www.linkedin.com/in/eragam-lakshminarayana>
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
@@ -228,7 +228,7 @@ Let's connect, collaborate, and create something amazing together!
 <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="lakshminarayanaeragam1@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
