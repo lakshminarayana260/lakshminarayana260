@@ -5,7 +5,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Banner"/>
 </picture>
 
-# Hey there, I'm Balu 👋
+# Hey there, I'm lakshminarayana 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Python+Developer;Django+Developer;SQL+Enthusiast;Future+Software+Engineer;Always+Learning+New+Things!" alt="Typing SVG"/>
 
