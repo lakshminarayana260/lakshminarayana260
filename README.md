@@ -7,8 +7,7 @@
 
 # Hey there, I'm lakshminarayana 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Python+Developer;Django+Developer;SQL+Enthusiast;Future+Software+Engineer;Always+Learning+New+Things!" alt="Typing SVG"/>
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true"/>
 <br/>
 
 <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=161B22"/>
