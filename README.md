@@ -15,8 +15,8 @@
 
 <br/>
 
-<a href="https://github.com/lakshminaryana260">
-<img src="https://img.shields.io/github/followers/lakshminaryana260?label=Followers&style=for-the-badge&color=EF93C4&labelColor=161B22" alt="Followers"/>
+<a href="https://github.com/lakshminarayana260">
+<img src="https://img.shields.io/github/followers/lakshminarayana260?label=Followers&style=for-the-badge&color=EF93C4&labelColor=161B22" alt="Followers"/>
 </a>
 
 <a href="https://github.com/lakshminaryana260?tab=repositories">
@@ -98,13 +98,13 @@ Learn every day, build something useful, and never stop growing!
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lakshminaryana260&show_icons=true&theme=radical&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&hide_border=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lakshminarayana260&show_icons=true&theme=radical&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&hide_border=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshminaryana260&layout=compact&theme=radical&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0&hide_border=true" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshminarayana260&layout=compact&theme=radical&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=lakshminaryana260&theme=radical&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=lakshminarayana260&theme=radical&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub Streak"/>
 
 </div>
 
@@ -114,7 +114,7 @@ Learn every day, build something useful, and never stop growing!
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakshminaryana260&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" alt="Contribution Activity"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakshminarayana260&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" alt="Contribution Activity"/>
 
 </div>
 
@@ -125,9 +125,9 @@ Learn every day, build something useful, and never stop growing!
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshminaryana260/lakshminaryana260/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lakshminaryana260/lakshminaryana260/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/lakshminaryana260/lakshminaryana260/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshminarayana260/lakshminarayana260/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lakshminarayana260/lakshminarayana260/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/lakshminarayana260/lakshminarayana260/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
@@ -184,12 +184,12 @@ Paste the following code into that file.
 
 <div align="center">
 
-<a href="https://github.com/lakshminaryana260">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshminaryana260&repo=YOUR_PROJECT_1&theme=radical&bg_color=0D1117&title_color=EF93C4&hide_border=true" alt="Project 1"/>
+<a href="https://github.com/lakshminarayana260">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshminarayana260&repo=YOUR_PROJECT_1&theme=radical&bg_color=0D1117&title_color=EF93C4&hide_border=true" alt="Project 1"/>
 </a>
 
-<a href="https://github.com/lakshminaryana260">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshminaryana260&repo=YOUR_PROJECT_2&theme=radical&bg_color=0D1117&title_color=EF93C4&hide_border=true" alt="Project 2"/>
+<a href="https://github.com/lakshminarayana260">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshminarayana260&repo=YOUR_PROJECT_2&theme=radical&bg_color=0D1117&title_color=EF93C4&hide_border=true" alt="Project 2"/>
 </a>
 
 </div>
@@ -208,7 +208,7 @@ Let's connect, collaborate, and create something amazing together!
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="www.linkedin.com/in/eragam-lakshminarayana>
+<a href="www.linkedin.com/in/eragam-lakshminarayana-29b867459>
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
