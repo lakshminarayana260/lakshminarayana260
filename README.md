@@ -36,13 +36,13 @@
 
 ---
 
-<h2 align="center">🌸 About Me</h2>
+<h2 align="center"> About Me</h2>
 
 <table align="center" width="100%">
 <tr>
 <td width="65%" valign="middle">
 
-### Hello! I'm Lakshmi Narayana 💗
+### Hello! I'm Lakshmi Narayana 
 
 - 🎓 B.Com Computers Graduate.
 - 💻 Aspiring Software Developer.
